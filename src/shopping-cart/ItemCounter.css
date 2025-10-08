@@ -1,0 +1,26 @@
+
+.btn-add {
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 12px;
+    margin: 5px
+}
+
+.btn-add:hover {
+    cursor: pointer;
+}
+
+.btn-substract {
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 12px;
+    margin: 5px
+}
+
+.btn-substract:hover {
+    cursor: pointer;
+}
